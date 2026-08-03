@@ -1,0 +1,12 @@
+river>=0.21.0
+scikit-learn>=1.4.0
+pandas>=2.1.0
+numpy>=1.26.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+pyyaml>=6.0.1
+pytest>=8.0.0
+pytest-json-report>=1.5.0
+cairosvg>=2.7.1
+pillow>=10.2.0
+loguru>=0.7.2

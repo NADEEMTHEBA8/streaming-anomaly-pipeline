@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streaming-anomaly-pipeline"
+version = "1.0.0"
+description = "Continuous Streaming Anomaly Detection Pipeline"
+authors = [{name = "Nadeem Theba", email = "nadeemtheba8@gmail.com"}]
+dependencies = [
+    "river>=0.21.0",
+    "scikit-learn>=1.4.0",
+    "pandas>=2.1.0",
+    "numpy>=1.26.0",
+    "pydantic>=2.6.0",
+    "loguru>=0.7.2"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+pythonpath = "."
